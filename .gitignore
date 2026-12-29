@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.exe
+*.syso
+go-launcher/assets.zip
+electron/app/
+.DS_Store
+Thumbs.db
