@@ -81,7 +81,7 @@ jobs:
 
       - name: Install dependencies
         working-directory: electron
-        run: npm install --no-audit --no-fund electron electron-builder
+        run: npm install --no-audit --no-fund
 
       - name: Build Electron Windows installer
         working-directory: electron
